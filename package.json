@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/Edvaize-LTU/Tower-Trouble/issues"
   },
-  "homepage": "https://github.com/Edvaize-LTU/Tower-Trouble#readme"
+  "homepage": "https://github.com/Edvaize-LTU/Tower-Trouble#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
