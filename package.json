@@ -8,10 +8,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github.com:Edvaize-LTU/Tower-Trouble.git"
+    "url": "git+ssh://git@github.com/Edvaize-LTU/Tower-Trouble.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Edvaize-LTU/Tower-Trouble/issues"
+  },
+  "homepage": "https://github.com/Edvaize-LTU/Tower-Trouble#readme"
 }
