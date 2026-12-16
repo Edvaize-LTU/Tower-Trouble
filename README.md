@@ -1,6 +1,9 @@
 # Tower-Trouble
 Projekt tillhörande kursen D0020E, som avser att utveckla spelet Tower Trouble.
 
+# Länkar
+[Project Backlog](https://github.com/users/Edvaize-LTU/projects/2/views/1)
+
 # Språkanvändning
 **SVENSKA**\
 Huvudsakligen skall svenska användas i samtliga texter där syftet är att dela information.
