@@ -3,17 +3,20 @@ Projekt tillhörande kursen D0020E, som avser att utveckla spelet Tower Trouble.
 
 # Språkanvändning
 **SVENSKA**
+
 Huvudsakligen skall svenska användas i samtliga texter där syftet är att dela information.
 * README, samtliga `.md` filer, etc…
 * Issues med beskrivning
 * Övrig informativ text
 
 **ENGELSKA**
+
 Kod skall främst skrivas på engelska.
 * Mappar, filer, etc...
 * Variabler, funktioner, etc...
 
 **BLANDAT SPRÅK**
+
 I vissa tillfällen är blandat språk tillåtet.
 * Kommentarer i kod
 * Kommentarer vid Git Commits
