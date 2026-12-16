@@ -1,9 +1,22 @@
 # Tower-Trouble
-Project in D0020E Course about making a game called Tower Trouble.
+Projekt tillhörande kursen D0020E, som avser att utveckla spelet Tower Trouble.
 
-# Språk
-Huvudsakligen svenska
-README, Dokument
+# Språkanvändning
+**SVENSKA**
+Huvudsakligen skall svenska användas i samtliga texter där syftet är att dela information.
+* README, samtliga `.md` filer, etc…
+* Issues med beskrivning
+* Övrig informativ text
+
+**ENGELSKA**
+Kod skall främst skrivas på engelska.
+* Mappar, filer, etc...
+* Variabler, funktioner, etc...
+
+**BLANDAT SPRÅK**
+I vissa tillfällen är blandat språk tillåtet.
+* Kommentarer i kod
+* Kommentarer vid Git Commits
 
 # Definition of Done (DoD)
 * Samtliga acceptanskriterier för posten är uppfyllda
@@ -11,17 +24,19 @@ README, Dokument
 * Koden är granskad och godkänd av minst en annan gruppmedlem
 * Specificering av hur granskningar sker står i (annat dokument)
 * Koden integreras bra in i main branschen utan buggar
-* Efter merging körs koden i demomiljön.
+* Efter merging körs koden i demomiljön
 
 # AI
 
 
-# Developed By
-Axel Alstréus 
-Edvin Ingemarsson
-Sebastian Samuelsson
-Hugo Söderström
-Linnea Villskog
+# Utvecklad av
+_Projektägare: Josef Hallberg_
 
-Luleå University of Technology
-Project in Computer Science and Engineering (D0020E)
+* Axel Alstréus
+* Edvin Ingemarsson
+* Sebastian Samuelsson
+* Hugo Söderström
+* Linnea Villskog
+
+Luleå Tekniska Universitet
+Projekt i Datateknik (D0020E) [till kursplan ->](https://www.ltu.se/utbildning/utbildningsplan-och-kursplan/kursplan?id=D0020E)
