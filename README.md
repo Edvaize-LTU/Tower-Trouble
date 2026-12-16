@@ -2,21 +2,18 @@
 Projekt tillhörande kursen D0020E, som avser att utveckla spelet Tower Trouble.
 
 # Språkanvändning
-**SVENSKA**
-
+**SVENSKA**\
 Huvudsakligen skall svenska användas i samtliga texter där syftet är att dela information.
 * README, samtliga `.md` filer, etc…
 * Issues med beskrivning
 * Övrig informativ text
 
-**ENGELSKA**
-
+**ENGELSKA**\
 Kod skall främst skrivas på engelska.
 * Mappar, filer, etc...
 * Variabler, funktioner, etc...
 
-**BLANDAT SPRÅK**
-
+**BLANDAT SPRÅK**\
 I vissa tillfällen är blandat språk tillåtet.
 * Kommentarer i kod
 * Kommentarer vid Git Commits
@@ -41,5 +38,5 @@ _Projektägare: Josef Hallberg_
 * Hugo Söderström
 * Linnea Villskog
 
-Luleå Tekniska Universitet
+Luleå Tekniska Universitet\
 Projekt i Datateknik (D0020E) [till kursplan ->](https://www.ltu.se/utbildning/utbildningsplan-och-kursplan/kursplan?id=D0020E)
