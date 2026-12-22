@@ -1,7 +1,7 @@
 # Tower-Trouble
 Projekt tillhörande kursen D0020E, som avser att utveckla spelet Tower Trouble.
 
-# Inehåll
+# Innehåll
 
 * [Länkar](Länkar)
 * [Språkanvändning](Språkanvändning)
