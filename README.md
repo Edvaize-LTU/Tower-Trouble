@@ -31,15 +31,20 @@ I vissa tillfällen är blandat språk tillåtet.
 
 # AI
 
+# Referenser
+**Phaser.io**\
+Paket från phaser används för simulering av fysik där kollition och gravitation kommer avgöra om tornet rasar eller inte.
+[Phaser.io Skills](https://github.com/phaserjs/skills)
 
 # Utvecklad av
 _Projektägare: Josef Hallberg_
 
 * Axel Alstréus
 * Edvin Ingemarsson
-* Sebastian Samuelsson
 * Hugo Söderström
 * Linnea Villskog
+* Sebastian Samuelsson
+
 
 Luleå Tekniska Universitet\
 Projekt i Datateknik (D0020E) [till kursplan ->](https://www.ltu.se/utbildning/utbildningsplan-och-kursplan/kursplan?id=D0020E)
