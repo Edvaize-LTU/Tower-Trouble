@@ -52,7 +52,7 @@ Enligt kursens ramföruttsättningar så får AI-verktyg användas på följande
 Gruppen har tillsammans med PO beslutat att AI får användas flitigt som verktyg under utvecklingen, detta då det innebär flertal underlättnings möjligheter när det kommer till felsökningar, förståelse samt inlärnings möjligheter. Då användning av AI som verktyg förekommer i projektet har tydliga grunder tagits fram som riktmedel till ett ansvarfullt arbete.
 
 **Ansvarsgrunder för användning av AI-verktyg**
-* Förstå allt: designval och arkitekturbeslut skall kunna förklaras av samtliga.
+* Förstå allt: designval och arkitekturbeslut skall kunna förklaras av samtliga. 
 * AI-genererad kod testas och granskas i proportion till vad som kan gå fel, där antaganden antecknas och presenteras.
 * Kompetens representeras genom förklaring av teststrategi med ingående delar om vad som täcks och vad som inte täcks
 * All kod ägs av projektgruppen, oavsett ursprung
