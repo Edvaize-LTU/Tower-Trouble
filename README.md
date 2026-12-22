@@ -41,14 +41,14 @@ I vissa tillfällen är blandat språk tillåtet.
 
 
 # Utvecklad av
-_Projektägare: Josef Hallberg_
 
 * Axel Alstréus
 * Edvin Ingemarsson
+* Sebastian Samuelsson
 * Hugo Söderström
 * Linnea Villskog
-* Sebastian Samuelsson
 
+_Projektägare: Josef Hallberg_
 
 Luleå Tekniska Universitet\
 Projekt i Datateknik (D0020E) [till kursplan ->](https://www.ltu.se/utbildning/utbildningsplan-och-kursplan/kursplan?id=D0020E)
