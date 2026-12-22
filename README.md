@@ -12,9 +12,10 @@ Huvudsakligen skall svenska användas i samtliga texter där syftet är att dela
 * Övrig informativ text
 
 **ENGELSKA**\
-Kod skall främst skrivas på engelska.
+Kod skall främst skrivas på engelska med vissa undantag.
 * Mappar, filer, etc...
 * Variabler, funktioner, etc...
+* UML-diagram och storyboard
 
 **BLANDAT SPRÅK**\
 I vissa tillfällen är blandat språk tillåtet.
