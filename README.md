@@ -3,12 +3,12 @@ Projekt tillhörande kursen D0020E, som avser att utveckla spelet Tower Trouble.
 
 # Innehåll
 
-* [Länkar](Länkar)
-* [Språkanvändning](Språkanvändning)
-* [Definition of Done (DoD)](DefinitionofDone(DoD))
-* [AI](AI)
-* [Referenser](Referenser)
-* [Utvecklad av](Utvecklad_av)
+* [Länkar](#länkar)
+* [Språkanvändning](#språkanvändning)
+* [Definition of Done (DoD)](#definition-of-done-dod)
+* [AI](#ai)
+* [Referenser](#referenser)
+* [Utvecklad av](#utvecklad-av)
 
 # Länkar
 [Project Backlog](https://github.com/users/Edvaize-LTU/projects/2/views/1)
