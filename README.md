@@ -36,7 +36,7 @@ I vissa tillfällen är blandat språk tillåtet.
 [Phaser.io](https://github.com/phaserjs/phaser) används för rendering av grafik.
 
 **Matter.js**\
-[Matter.js](https://github.com/liabru/matter-js) används för fysik simulering där kollition och gravitation kommer avgöra om tornet rasar eller inte.
+[Matter.js](https://github.com/liabru/matter-js) används för fysik simulering där kollision och gravitation kommer avgöra om tornet rasar eller inte.
 
 
 # Utvecklad av
