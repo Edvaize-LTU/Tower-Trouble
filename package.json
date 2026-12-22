@@ -2,7 +2,7 @@
   "name": "tower-trouble",
   "version": "1.0.0",
   "description": "Project in D0020E Course about making a game called Tower Trouble.",
-  "main": "index.js",
+  "main": "server/server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
