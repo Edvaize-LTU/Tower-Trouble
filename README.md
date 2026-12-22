@@ -35,6 +35,7 @@ I vissa tillfällen är blandat språk tillåtet.
 
 
 # AI
+**Ramförutsättningar**\
 Enligt kursens ramföruttsättningar så får AI-verktyg användas på följande sätt:
 * Lärstöd och förklaringar
 * Kodgenerering
