@@ -1,8 +1,10 @@
 # Tower-Trouble
 Projekt tillhörande kursen D0020E, som avser att utveckla spelet Tower Trouble.
 
+
 # Länkar
 [Project Backlog](https://github.com/users/Edvaize-LTU/projects/2/views/1)
+
 
 # Språkanvändning
 **SVENSKA**\
@@ -22,6 +24,7 @@ I vissa tillfällen är blandat språk tillåtet.
 * Kommentarer i kod
 * Kommentarer vid Git Commits
 
+
 # Definition of Done (DoD)
 * Samtliga acceptanskriterier för posten är uppfyllda
 * Automatiska tester blir godkända (passerar CI)
@@ -30,7 +33,21 @@ I vissa tillfällen är blandat språk tillåtet.
 * Koden integreras bra in i main branschen utan buggar
 * Efter merging körs koden i demomiljön
 
+
 # AI
+Enligt kursens ramföruttsättningar så får AI-verktyg användas på följande sätt:
+* Lärstöd och förklaringar
+* Kodgenerering
+* Problemlösning och felsökning
+* Dokumentation
+Gruppen har tillsammans med PO beslutat att AI får användas flitigt som verktyg under utvecklingen, detta då det innebär flertal underlättnings möjligheter när det kommer till felsökningar, förståelse samt inlärnings möjligheter. Då användning av AI som verktyg förekommer i projektet har tydliga grunder tagits fram som riktmedel till ett ansvarfullt arbete.
+
+**Ansvarsgrunder för användning av AI-verktyg**\
+* Förstå allt: designval och arkitekturbeslut skall kunna förklaras av samtliga.
+* AI-genererad kod testas och granskas i proportion till vad som kan gå fel, där antaganden antecknas och presenteras.
+* Kompetens representeras genom förklaring av teststrategi med ingående delar om vad som täcks och vad som inte täcks
+* All kod ägs av projektgruppen, oavsett ursprung
+
 
 # Referenser
 **Phaser.io**\
